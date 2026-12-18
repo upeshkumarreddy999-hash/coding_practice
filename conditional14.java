@@ -1,5 +1,5 @@
 //Write a Java program to find the greatest of three numbers using nested if.
-public class task9 {
+public class conditional14{
     public static void main(String[] args) {
         int a= 10;
         int b=20;
